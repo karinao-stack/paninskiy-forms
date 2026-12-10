@@ -1,0 +1,10 @@
+{
+  "name": "paninskiy-forms",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Обработчик заявок с paninskiy-lab.ru: письмо на почту лаборатории",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": { "nodemailer": "6.9.16" }
+}
